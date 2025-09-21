@@ -1,4 +1,4 @@
-# db.py - FIXED VERSION
+# db.py - DATABASE SETUP
 import os
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base

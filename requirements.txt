@@ -1,4 +1,10 @@
-# requirements.txt - UPDATED VERSION
+# requirements_flask.txt - COMPLETE FLASK VERSION
+# Core Flask dependencies
+flask>=2.3.0
+flask-cors>=4.0.0
+werkzeug>=2.3.0
+
+# Original project dependencies
 streamlit>=1.28.0
 PyMuPDF>=1.23.0
 python-docx>=0.8.11
@@ -12,14 +18,7 @@ rank-bm25>=0.2.2
 rapidfuzz>=3.6.1
 SQLAlchemy>=2.0.29
 pydantic>=2.7.0
-streamlit-aggrid>=1.0.5
-streamlit-echarts>=0.4.0
 
-# Additional dependencies for better performance
-plotly>=5.17.0
-matplotlib>=3.7.0
-seaborn>=0.12.0
-
-# Optional: For OCR support
-# pytesseract>=0.3.10
-# pillow>=10.0.0
+# Additional Flask utilities
+gunicorn>=21.2.0
+python-multipart>=0.0.6
